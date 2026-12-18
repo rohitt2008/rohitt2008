@@ -47,7 +47,7 @@ class Rohit:
 
 | Project | Stack | Description |
 |--------|-------|-------------|
-| 🚦 [Raceframe](https://github.com/rohitt2008/rohitt2008/tree/main/raceframe) · [Live demo](https://rohitt2008.github.io/project1/raceframe/) | `Node.js` · `SQLite` | Replay database races, find the smallest change in event order that flips the outcome, and export a regression test. |
+
 | 💰 [FinPilot](https://github.com/rohitt2008/FinPilot) | `JavaScript` | Intelligent personal finance assistant |
 | 📊 [personal-finance-manager](https://github.com/rohitt2008/personal-finance-manager) | `Java` | Full-featured finance tracking application |
 | 🏡 [Stayhub](https://github.com/rohitt2008/Stayhub) | `EJS` | Airbnb-style accommodation listing platform |
