@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.openai/local*
+.env
+.env.*
+*.sqlite*
+*.log
+*.pem
+*.key
+*.tar.gz
+.DS_Store
+coverage/

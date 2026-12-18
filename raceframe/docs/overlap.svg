@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 970 242" role="img" aria-labelledby="title desc">
+<title id="title">The double booking spans Jhansi to Agra</title>
+<desc id="desc">Requests A and B each need the only seat between Jhansi and Agra.</desc>
+<rect width="970" height="242" fill="#12151c" rx="18"/>
+<g font-family="system-ui, sans-serif" font-size="17">
+<text x="38" y="46" font-size="23" font-weight="700" fill="#ff915f">Raceframe</text>
+<text x="914" y="46" text-anchor="end" fill="#a3a9b5">One seat on each leg</text>
+<rect x="442" y="69" width="213" height="126" rx="10" fill="#ff7079" opacity=".12"/>
+<path d="M232 69V195M442 69V195M655 69V195M865 69V195" stroke="#57606f" stroke-dasharray="3 6"/>
+<g fill="#55cafc"><text x="38" y="106">Request A</text><rect x="232" y="93" width="423" height="10" rx="5"/></g>
+<g fill="#b096ff"><text x="38" y="170">Request B</text><rect x="442" y="157" width="423" height="10" rx="5"/></g>
+<g text-anchor="middle" fill="#ebedf2"><text x="232" y="221">Bhopal</text><text x="442" y="221">Jhansi</text><text x="655" y="221">Agra</text><text x="865" y="221">Delhi</text><text x="548" y="137" fill="#ff8791" font-weight="bold">2 claims / 1 seat</text></g>
+</g></svg>
